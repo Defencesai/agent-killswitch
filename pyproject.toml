@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-killswitch"
+version = "0.1.0"
+description = "Emergency halt, dead-man's switch heartbeat leases, anomaly auto-trip, and instant capability revocation engine for autonomous AI agent fleets."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Defences.ai Engineering", email = "info@defences.ai" }
+]
+keywords = ["ai-agents", "security", "kill-switch", "dead-mans-switch", "fleet-governance", "circuit-breaker"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://defences.ai"
+Repository = "https://github.com/defences-ai/agent-killswitch"
+Issues = "https://github.com/defences-ai/agent-killswitch/issues"
+
+[project.scripts]
+agent-killswitch = "agent_killswitch.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
