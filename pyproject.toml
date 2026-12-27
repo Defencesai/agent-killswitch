@@ -32,8 +32,8 @@ dev = ["pytest>=7.0"]
 
 [project.urls]
 Homepage = "https://defences.ai"
-Repository = "https://github.com/defences-ai/agent-killswitch"
-Issues = "https://github.com/defences-ai/agent-killswitch/issues"
+Repository = "https://github.com/Defencesai/agent-killswitch"
+Issues = "https://github.com/Defencesai/agent-killswitch/issues"
 
 [project.scripts]
 agent-killswitch = "agent_killswitch.cli:main"
